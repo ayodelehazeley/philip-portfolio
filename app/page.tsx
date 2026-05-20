@@ -8,9 +8,9 @@ import {
   Cloud,
   Brain,
   Server,
-  Github,
-  Linkedin,
   Mail,
+  Linkedin,
+  Github,
   ExternalLink,
 } from "lucide-react";
 
@@ -54,46 +54,19 @@ const projects = [
 ];
 
 const experience = [
-  {
-    role: "Operations Specialist",
-    company: "Sand Technologies",
-    period: "2025 - Present",
-  },
-  {
-    role: "Technology Project Consultant",
-    company: "GTMS Liberia",
-    period: "2025",
-  },
-  {
-    role: "Chief Information Security Officer",
-    company: "First Bank Sierra Leone",
-    period: "2024",
-  },
-  {
-    role: "Digital, Retention & Loyalty Lead",
-    company: "Orange Sierra Leone",
-    period: "2023",
-  },
-  {
-    role: "Digital Systems Analyst",
-    company: "Project Last Mile",
-    period: "2022",
-  },
-  {
-    role: "National ICT Coordinator",
-    company: "SOS Children’s Villages Sierra Leone",
-    period: "2020",
-  },
-  {
-    role: "Chief Technology Officer",
-    company: "Track Your Build Africa",
-    period: "2018 - 2020",
-  },
+  { role: "Operations Specialist", company: "Sand Technologies", period: "2025 - Present" },
+  { role: "Technology Project Consultant", company: "GTMS Liberia", period: "2025" },
+  { role: "Chief Information Security Officer", company: "First Bank Sierra Leone", period: "2024" },
+  { role: "Digital, Retention & Loyalty Lead", company: "Orange Sierra Leone", period: "2023" },
+  { role: "Digital Systems Analyst", company: "Project Last Mile", period: "2022" },
+  { role: "National ICT Coordinator", company: "SOS Children’s Villages Sierra Leone", period: "2020" },
+  { role: "Chief Technology Officer", company: "Track Your Build Africa", period: "2018 - 2020" },
 ];
 
 export default function Home() {
   return (
     <main className="bg-black text-white min-h-screen">
+
       {/* HERO */}
       <section className="max-w-7xl mx-auto px-6 py-28">
         <motion.div
@@ -121,6 +94,7 @@ export default function Home() {
             <a
               href="https://linkedin.com/in/dele-hazeley"
               target="_blank"
+              rel="noopener noreferrer"
               className="bg-white text-black px-6 py-3 rounded-2xl font-medium flex items-center gap-2 hover:scale-105 transition"
             >
               <Linkedin size={18} />
@@ -150,13 +124,10 @@ export default function Home() {
         <div className="grid md:grid-cols-2 gap-12">
           <div>
             <h2 className="text-3xl font-bold mb-6">About Me</h2>
-
             <p className="text-zinc-400 leading-relaxed">
               I specialize in cybersecurity, cloud infrastructure, AI-powered
               systems, DevSecOps, digital transformation, and enterprise
-              technology strategy. I have led and contributed to projects
-              across banking, telecoms, logistics, public health, fintech,
-              and humanitarian sectors.
+              technology strategy.
             </p>
           </div>
 
@@ -164,33 +135,21 @@ export default function Home() {
             <div className="bg-zinc-900 p-6 rounded-3xl">
               <Cloud className="mb-4" />
               <h3 className="font-semibold mb-2">Cloud & DevOps</h3>
-              <p className="text-zinc-400 text-sm">
-                AWS, Azure, Docker, Terraform, Jenkins, CI/CD
-              </p>
             </div>
 
             <div className="bg-zinc-900 p-6 rounded-3xl">
               <Shield className="mb-4" />
               <h3 className="font-semibold mb-2">Cybersecurity</h3>
-              <p className="text-zinc-400 text-sm">
-                SIEM, IAM, VAPT, ISO 27001, Threat Detection
-              </p>
             </div>
 
             <div className="bg-zinc-900 p-6 rounded-3xl">
               <Brain className="mb-4" />
               <h3 className="font-semibold mb-2">AI & Data</h3>
-              <p className="text-zinc-400 text-sm">
-                GPT APIs, NLP, LangChain, HuggingFace, Analytics
-              </p>
             </div>
 
             <div className="bg-zinc-900 p-6 rounded-3xl">
               <Server className="mb-4" />
               <h3 className="font-semibold mb-2">Infrastructure</h3>
-              <p className="text-zinc-400 text-sm">
-                VMware, Linux, Networking, Active Directory
-              </p>
             </div>
           </div>
         </div>
@@ -212,10 +171,7 @@ export default function Home() {
                   <h3 className="text-xl font-semibold">{item.role}</h3>
                   <p className="text-zinc-400 mt-1">{item.company}</p>
                 </div>
-
-                <span className="text-zinc-500 mt-3 md:mt-0">
-                  {item.period}
-                </span>
+                <span className="text-zinc-500 mt-3 md:mt-0">{item.period}</span>
               </div>
             </motion.div>
           ))}
@@ -223,10 +179,7 @@ export default function Home() {
       </section>
 
       {/* PROJECTS */}
-      <section
-        id="projects"
-        className="max-w-7xl mx-auto px-6 py-20 border-t border-zinc-900"
-      >
+      <section id="projects" className="max-w-7xl mx-auto px-6 py-20 border-t border-zinc-900">
         <h2 className="text-3xl font-bold mb-12">Featured Projects</h2>
 
         <div className="grid md:grid-cols-2 gap-8">
@@ -235,12 +188,12 @@ export default function Home() {
               key={index}
               href={project.link}
               target="_blank"
+              rel="noopener noreferrer"
               whileHover={{ y: -6 }}
               className="bg-zinc-900 border border-zinc-800 rounded-3xl p-8 block"
             >
               <div className="flex items-center justify-between">
                 <h3 className="text-2xl font-semibold">{project.title}</h3>
-
                 <ExternalLink size={20} />
               </div>
 
@@ -277,9 +230,7 @@ export default function Home() {
 
       {/* LEADERSHIP */}
       <section className="max-w-7xl mx-auto px-6 py-20 border-t border-zinc-900">
-        <h2 className="text-3xl font-bold mb-12">
-          Leadership & Community
-        </h2>
+        <h2 className="text-3xl font-bold mb-12">Leadership & Community</h2>
 
         <div className="grid md:grid-cols-2 gap-6">
           {[
@@ -288,10 +239,7 @@ export default function Home() {
             "Africa Blockchain University – Technical Advisor",
             "HOT Board Member Nominee",
           ].map((item, index) => (
-            <div
-              key={index}
-              className="bg-zinc-900 border border-zinc-800 p-6 rounded-3xl"
-            >
+            <div key={index} className="bg-zinc-900 border border-zinc-800 p-6 rounded-3xl">
               {item}
             </div>
           ))}
@@ -302,36 +250,22 @@ export default function Home() {
       <footer className="border-t border-zinc-900 py-12 px-6">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <h3 className="font-semibold text-xl">
-              Philip Ayodele Hazeley
-            </h3>
-
+            <h3 className="font-semibold text-xl">Philip Ayodele Hazeley</h3>
             <p className="text-zinc-500 mt-2">
               Cybersecurity • Cloud • AI • Digital Transformation
             </p>
           </div>
 
           <div className="flex items-center gap-5">
-            <a
-              href="https://github.com/"
-              target="_blank"
-              className="hover:text-zinc-400"
-            >
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
               <Github />
             </a>
 
-            <a
-              href="https://linkedin.com/in/dele-hazeley"
-              target="_blank"
-              className="hover:text-zinc-400"
-            >
+            <a href="https://linkedin.com/in/dele-hazeley" target="_blank" rel="noopener noreferrer">
               <Linkedin />
             </a>
 
-            <a
-              href="mailto:ayodelehazeley@gmail.com"
-              className="hover:text-zinc-400"
-            >
+            <a href="mailto:ayodelehazeley@gmail.com">
               <Mail />
             </a>
           </div>

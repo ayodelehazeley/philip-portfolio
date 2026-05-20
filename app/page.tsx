@@ -9,8 +9,8 @@ import {
   Brain,
   Server,
   Mail,
-  Linkedin,
-  Github,
+  Unlink,
+  Computer,
   ExternalLink,
 } from "lucide-react";
 
@@ -97,7 +97,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="bg-white text-black px-6 py-3 rounded-2xl font-medium flex items-center gap-2 hover:scale-105 transition"
             >
-              <Linkedin size={18} />
+              <Unlink size={18} />
               LinkedIn
             </a>
 
@@ -258,11 +258,11 @@ export default function Home() {
 
           <div className="flex items-center gap-5">
             <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
-              <Github />
+              <Unlink />
             </a>
 
             <a href="https://linkedin.com/in/dele-hazeley" target="_blank" rel="noopener noreferrer">
-              <Linkedin />
+              <Computer />
             </a>
 
             <a href="mailto:ayodelehazeley@gmail.com">
